@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Módulo 1: Arquitectura Emocional - Symon Pinilla</title>
+  <meta content="Evidencia Módulo 1: Arquitectura Emocional I.V.U. - Symon Andrés Pinilla Arias" name="description">
+  <meta content="Arquitectura Emocional, Univalle, TEDESOFT, Symon Pinilla, IVU" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- Ajustes personalizados para equilibrar el carrusel y las tarjetas -->
+  <style>
+    .portfolio-details-slider .swiper-slide img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .custom-card {
+      background-color: #ffffff;
+      border: 1px solid #e9ecef;
+      border-radius: 10px;
+      padding: 25px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      height: 100%;
+    }
+
+    .custom-card h3,
+    .custom-card h4 {
+      font-weight: 700;
+      color: #272829;
+      margin-bottom: 15px;
+    }
+
+    .custom-card p {
+      text-align: justify;
+      line-height: 1.7;
+      color: #444;
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+
+<body class="portfolio-details-page">
+
+  <header id="header" class="header dark-background d-flex flex-column">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+
+    <div class="profile-img">
+      <img src="assets/img/my-profile-img.jpg" alt="Symon Pinilla" class="img-fluid rounded-circle">
+    </div>
+
+    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+      <h1 class="sitename">Symon Pinilla</h1>
+    </a>
+
+    <div class="social-links text-center">
+      <a href="https://www.instagram.com/4ndr3s._.21/" target="_blank" class="instagram" title="Instagram"><i class="bi bi-instagram"></i></a>
+    </div>
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Inicio</a></li>
+        <li><a href="index.html#about"><i class="bi bi-person navicon"></i> Sobre Mí</a></li>
+        <li><a href="index.html#portfolio" class="active"><i class="bi bi-images navicon"></i> Clases y Evidencias</a></li>
+        <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Justificación</a></li>
+        <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title dark-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">Módulo 1: Arquitectura Emocional</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li class="current">Clases y Evidencias</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Portfolio Details Section -->
+    <section id="portfolio-details" class="portfolio-details section">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- FILA 1: Carrusel (7 columnas) + Ficha Técnica (5 columnas) -->
+        <div class="row gy-4 align-items-stretch mb-4">
+
+          <div class="col-lg-7">
+            <div class="portfolio-details-slider swiper init-swiper">
+
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 600,
+                  "autoplay": {
+                    "delay": 5000
+                  },
+                  "slidesPerView": "auto",
+                  "pagination": {
+                    "el": ".swiper-pagination",
+                    "type": "bullets",
+                    "clickable": true
+                  }
+                }
+              </script>
+
+              <div class="swiper-wrapper align-items-center">
+                <div class="swiper-slide">
+                  <img src="assets/img/portfolio/s1-foro-1.jpg" alt="Arquitectura Emocional para Desarrolladores">
+                </div>
+                <div class="swiper-slide">
+                  <img src="assets/img/portfolio/s1-portada-1.jpg" alt="Arquitectura Emocional para Desarrolladores">
+                </div>
+                <div class="swiper-slide">
+                  <img src="assets/img/portfolio/s1-taller-1.jpg" alt="Desarrollo de taller Playlist emocional universitaria">
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="200">
+            <div class="portfolio-info custom-card d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="border-bottom pb-2 mb-3">Evidencia de Aprendizaje</h3>
+                <ul class="list-unstyled">
+                  <li class="mb-3"><strong><i class="bi bi-journal-bookmark text-danger me-2"></i>Sesión:</strong> Clase Módulo 1: Sprint 1 - Mi Perfil Pro — I.V.U.</li>
+                  <li class="mb-3"><strong><i class="bi bi-cpu text-danger me-2"></i>Tema:</strong> Arquitectura Emocional</li>
+                  <li class="mb-3"><strong><i class="bi bi-people text-danger me-2"></i>Trabajo:</strong> Taller en grupo: Code review</li>
+                </ul>
+              </div>
+
+              <div class="mt-3 pt-3 border-top">
+                <a href="assets/docs/taller-sesion-1.pdf" target="_blank" class="btn btn-danger w-100 py-2 fw-semibold">
+                  <i class="bi bi-file-earmark-pdf-fill me-2"></i>Abrir taller (PDF)
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- Fin Fila 1 -->
+
+        <!-- FILA 2: Actividad Desarrollada y Reflexión en 2 columnas equilibradas -->
+        <div class="row gy-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+
+          <div class="col-lg-6">
+            <div class="custom-card">
+              <h4><i class="bi bi-music-note-beamed text-danger me-2"></i>Actividad Desarrollada</h4>
+              <p>
+                En este trabajo grupal analizamos cómo la música funciona como un regulador emocional usando metáforas
+                de programación. Entre todos elegimos canciones como <em>La Gozadera</em> y <em>Vivir Mi Vida</em>
+                para identificar qué emociones y reacciones físicas nos generan al escuchar, y pensando cómo una misma
+                melodía despierta sensaciones distintas en cada uno del equipo según su contexto personal. Después,
+                armamos una playlist universitaria para gestionar momentos de estrés, cansancio o tristeza durante la
+                carrera.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="custom-card">
+              <h4><i class="bi bi-lightbulb text-danger me-2"></i>Reflexión desde mi Punto de Vista</h4>
+              <p>
+                Este tema me hizo pensar en varias cosas, tales como la idea de que programar se trata únicamente de
+                lógica pura y habilidades técnicas, cuando en verdad hay que prestar mucha atención a nuestra mente, la
+                cual es el verdadero hardware que sostiene todo el proceso. A la vez, me ayudó a entender la diferencia
+                entre una emoción pasajera —como la frustración inmediata que uno siente ante un error en el código— y un
+                sentimiento más prolongado, lo cual me permite gestionar la presión de forma consciente antes de que me
+                sature. Identificarlo y aplicarlo tanto en mi estudio como en trabajos en grupo hace que mejore la comunicación
+                y evita que el estrés afecte mi rendimiento.
+              </p>
+            </div>
+          </div>
+
+        </div><!-- Fin Fila 2 -->
+
+        <!-- FILA 3: Fuente bibliográfica destacada al ancho completo -->
+        <div class="row" data-aos="fade-up" data-aos-delay="350">
+          <div class="col-12">
+            <div class="p-3 bg-light rounded border-start border-danger border-4 shadow-sm">
+              <h6 class="fw-bold mb-1 text-dark"><i class="bi bi-book me-2 text-danger"></i>Fuente de Información Primaria</h6>
+              <p class="fst-italic text-muted mb-0 small">
+                Universidad del Valle. (2026). <em>Sesión IL1.1: Arquitectura Emocional para Desarrolladores (Documentación
+                oficial para el 'Human OS' v1.0)</em> [Diapositivas de clase]. Tecnología en Desarrollo de Software, Yumbo,
+                Colombia.
+              </p>
+            </div>
+          </div>
+        </div><!-- Fin Fila 3 -->
+
+      </div>
+    </section><!-- /Portfolio Details Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+    <div class="container">
+      <div class="copyright text-center">
+        <img src="assets/img/logo-univalle.png" alt="Logo Universidad del Valle"
+          style="height: 45px; margin-bottom: 10px;">
+        <p>© 2026 <strong>Symon Andrés Pinilla Arias</strong> — Portafolio Académico I.V.U.</p>
+      </div>
+      <div class="credits">
+        <strong>Universidad del Valle — Sede Yumbo</strong> | Tecnología en Desarrollo de Software
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
